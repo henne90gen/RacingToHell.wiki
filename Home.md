@@ -11,10 +11,10 @@ On your way to Hell you'll be facing many difficult enemies and challenges.
 - free movement between lanes
 - shooting back
 - main menu
-- car skins
+- car skins  
 -> stats for cars
 - changing background (night map if the system clock says night)
 - speeding up from level to level
 - boss levels
-- backgrounds
--> city, desert, forest
+- backgrounds  
+-> city, desert, forest, hell
