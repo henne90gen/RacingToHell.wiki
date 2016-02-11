@@ -19,3 +19,4 @@ On your way to Hell you'll be facing many difficult enemies and challenges.
 - backgrounds  
 -> city, desert, forest, hell
 - gas canisters for shooting and driving
+- shooting enemy bullets
