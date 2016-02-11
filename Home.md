@@ -24,5 +24,6 @@ On your way to Hell you'll be facing many difficult enemies and challenges.
 -> stats for cars
 - speeding up from level to level
 - boss levels
+-> wall on road or tank like enemy
 - "Medkits"
 - changing background (night map if the system clock says night)
