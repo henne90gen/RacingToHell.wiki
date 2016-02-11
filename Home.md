@@ -3,7 +3,7 @@ Welcome to the RacingToHell wiki!
 You are a young and wild race car driver. The road lays ahead of you. There is only one goal: Race!
 On your way to Hell you'll be facing many difficult enemies and challenges.
 
----Features to be implemented---
+---Features---
 
 - highway with cars coming at you
 -> cars are shooting at you (space invaders with cars)
@@ -11,14 +11,18 @@ On your way to Hell you'll be facing many difficult enemies and challenges.
 - free movement between lanes
 - shooting back
 - main menu
-- car skins  
--> stats for cars
 - changing background (night map if the system clock says night)
-- speeding up from level to level
-- boss levels
 - backgrounds  
 -> city, desert, forest, hell
 - gas canisters for shooting and driving
 - shooting costs energy
 -> energy canisters
+
+
+---Features to be implemented---
+
+- car skins  
+-> stats for cars
+- speeding up from level to level
+- boss levels
 - "Medkits"
