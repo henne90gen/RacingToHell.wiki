@@ -27,3 +27,4 @@ On your way to Hell you'll be facing many difficult enemies and challenges.
 -> wall on road or tank like enemy
 - "Medkits"
 - changing background (night map if the system clock says night)
+- Sounds
