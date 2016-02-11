@@ -11,7 +11,6 @@ On your way to Hell you'll be facing many difficult enemies and challenges.
 - free movement between lanes
 - shooting back
 - main menu
-- changing background (night map if the system clock says night)
 - backgrounds  
 -> city, desert, forest, hell
 - gas canisters for shooting and driving
@@ -26,3 +25,4 @@ On your way to Hell you'll be facing many difficult enemies and challenges.
 - speeding up from level to level
 - boss levels
 - "Medkits"
+- changing background (night map if the system clock says night)
