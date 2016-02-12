@@ -28,3 +28,4 @@ On your way to Hell you'll be facing many difficult enemies and challenges.
 - "Medkits"
 - changing background (night map if the system clock says night)
 - Sounds
+- Controller-Support
