@@ -16,6 +16,7 @@ On your way to Hell you'll be facing many difficult enemies and challenges.
 - gas canisters for shooting and driving
 - shooting costs energy
 -> energy canisters
+- Toolboxes for Health
 
 
 ---Features to be implemented---
@@ -25,7 +26,6 @@ On your way to Hell you'll be facing many difficult enemies and challenges.
 - speeding up from level to level
 - boss levels
 -> wall on road or tank like enemy
-- "Medkits"
 - changing background (night map if the system clock says night)
 - Sounds
 - Controller-Support
