@@ -17,16 +17,14 @@ On your way to Hell you'll be facing many difficult enemies and challenges.
 - shooting costs energy
 -> energy canisters
 - Toolboxes for Health
-
+- car skins 
+-> stats for cars
+- speeding up from level to level
+- Sounds
 
 ---Features to be implemented---
 
-- car skins  
--> stats for cars
-- speeding up from level to level
 - boss levels
 -> wall on road or tank like enemy
-- changing background (night map if the system clock says night)
-- Sounds
 - Controller-Support
 - get rid of mouse and replace with cross-hair or line to aim
